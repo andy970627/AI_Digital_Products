@@ -9,6 +9,10 @@
 | 拼無縫圖 | `python3 scripts/pattern.py tile out/motifs/ out/kit1/p01.jpg --bg "#fbe9ec" --seed 1` | 3600 px、300 DPI JPG |
 | 接縫檢查 | `python3 scripts/pattern.py check out/kit1/p01.jpg out/kit1/p01_check.jpg` | 2x2 拼接＋平移半格 |
 | 整組重做 | `bash scripts/kits.sh` | `out/kits/valentine`、`out/kits/spring` 各 10 張＋預覽圖 |
+| 剪貼畫＋貼紙 | `python3 scripts/clipart.py valentine motifs/valentine out/png3000/valentine out/clipart/valentine`（先用 render_svg 出 3000 px） | PNG、SVG、貼紙頁、預覽 |
+| 著色線稿 | `python3 scripts/lineart.py motifs/valentine out/lineart-svg/valentine 4` → render_svg 2400 px | 黑線白底 SVG／PNG |
+| 著色頁 | `python3 scripts/coloring.py valentine out/lineart-png/valentine out/coloring/valentine` | 10 頁 PNG＋PDF＋預覽 |
+| Pinterest 圖釘 | `node scripts/pins.cjs out/pins` | 每商品 3 張 1000×1500 |
 | 預覽圖 | `python3 scripts/pattern.py preview out/kit1/p0*.jpg out/kit1/preview.jpg` | CF 用 1200x800 |
 
 - 拼圖時圖案超出邊界的部分會從對邊繞回來，所以一定無縫。

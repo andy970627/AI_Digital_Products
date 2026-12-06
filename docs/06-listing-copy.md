@@ -13,6 +13,20 @@
 - **CF 說明**：10 seamless spring patterns in soft cream, sage, sky and lilac. Daisies, bellflowers, poppies, cherry blossoms, leaves, eucalyptus, bees, butterflies and little bouquets. 3600×3600 px JPG, 300 DPI (12×12 in). Great for scrapbooking, spring and Easter crafts, stationery and backgrounds. Created with AI assistance.
 - **標籤**：spring digital paper, floral seamless pattern, daisy pattern, cherry blossom pattern, bee pattern, butterfly pattern, pastel floral, spring background, scrapbook paper, easter digital paper, botanical pattern, wildflower pattern, sage green, nursery pattern, cute floral
 
+## Kit 3／4：剪貼畫＋貼紙（`scripts/clipart.py`）
+- **CF 類別**：Graphics → Illustrations（2 點）；放 AI 類別。
+- **CF 標題**：Valentine Clipart Bundle – 15 Cute PNG & SVG Elements + Printable Sticker Sheet
+- **CF 說明**：15 hand-drawn-style Valentine elements: hearts, tulips, roses, love letters, bows, cupcakes, macarons and lovebirds. Transparent PNG (300 DPI, about 3000 px) and SVG, plus a US Letter printable sticker sheet. Created with AI assistance.
+- **標籤**：valentine clipart, heart clipart, valentine png, valentine svg, love clipart, printable stickers, planner stickers, cute clipart, valentine sticker sheet, lovebirds clipart, cupcake clipart, rose clipart, kids valentine, card making, scrapbook elements
+- 春季版：Spring Flower Clipart Bundle – 12 PNG & SVG Elements + Printable Sticker Sheet；標籤換成 spring clipart, flower clipart, bee clipart, butterfly clipart, daisy png, cherry blossom clipart, floral svg, printable stickers, planner stickers, easter clipart, botanical clipart, pastel clipart, nursery clipart, cute flowers, garden clipart
+
+## Kit 5／6：著色頁（`scripts/lineart.py`＋`scripts/coloring.py`）
+- **CF 類別**：Coloring Pages（2 點）；放 AI 類別。
+- **CF 標題**：Valentine Coloring Pages for Kids – 10 Bold and Easy Printable Pages
+- **CF 說明**：10 printable Valentine coloring pages with thick, simple outlines for toddlers and young kids: hearts, tulips, roses, love letters, cupcakes and little birds. US Letter, 300 DPI, PDF + PNG. Created with AI assistance.
+- **標籤**：valentine coloring pages, kids coloring pages, bold and easy coloring, toddler coloring, printable coloring pages, valentines day activity, heart coloring page, classroom valentine, preschool printable, simple coloring pages, coloring sheets, kids activity, valentine printable, love coloring, easy coloring
+- 春季版：Spring Coloring Pages for Kids – 10 Bold and Easy Printable Pages；標籤換成 spring coloring pages, flower coloring pages, bee coloring page, butterfly coloring page, easter activity, preschool spring, toddler coloring, bold and easy coloring, garden coloring, kids printable, classroom spring, simple coloring pages, coloring sheets, nature coloring, spring printable
+
 ## 圖庫（Adobe Stock、Freepik）
 - 一張一件，不放整組；標題寫成「Seamless pattern with …」，例如 `Seamless pattern with hearts, roses and lovebirds on blush pink background`。
 - 勾選「使用生成式 AI 工具製作」；關鍵字取上面標籤再加 `seamless`, `repeat`, `texture`, `wallpaper`, `textile`。

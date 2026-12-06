@@ -12,7 +12,8 @@
 | 印刷商品 | 作品集送出後再試 Zazzle；TeePublic 等有合適的設計再上 |
 | 產圖 | Claude 手寫 SVG 圖案為主（`motifs/`，不花錢）；ChatGPT 付費版是備案；Vercel AI Gateway 只用每月免費額度，不買點數 |
 | 店名 | Lark & Tulip（12/6 選定；商標初查見 `docs/05-brand.md`） |
-| 進度 | 2 組各 10 張已做好（情人節 15 個圖案、春季 12 個圖案，12/6）；下一步上 Adobe Stock 和 Behance，再申請 CF |
+| 進度 | 6 個商品已做好（12/6）：情人節、春季各一組數位紙、剪貼畫＋貼紙、著色頁；Pinterest 圖釘 18 張。下一步：上 Adobe Stock 和 Behance → 申請 CF → 開 Pinterest |
+| 驗證 | 上架前查需求、上架後 4 週比較三種商品（`docs/07-demand.md`） |
 | 收款 | PayPal 為主、Payoneer 備援；台灣帳戶收不收得到，等 CF 第一筆撥款實測 |
 
 ## 規則（每件都要守）
@@ -41,6 +42,8 @@
 | `docs/03-niche.md` | 利基比較與決定 |
 | `docs/04-listing-checklist.md` | 上架前檢查清單 |
 | `docs/05-brand.md` | 店名與商標查詢紀錄 |
+| `docs/07-demand.md` | 市場驗證方法與判斷規則 |
+| `docs/08-pinterest.md` | Pinterest 開帳號、看板、圖釘文案 |
 | `tracking/listings.csv` | 上架追蹤與停損計數 |
 | `motifs/` | Claude 手寫的 SVG 圖案原始檔（向量） |
 | `prompts/chatgpt-motifs.md` | ChatGPT 產圖案的提示詞（備案） |
