@@ -131,20 +131,44 @@ def cmd_tile(args):
     size = args.size
     canvas = Image.new("RGBA", (size, size), args.bg)
     target = size * args.motif_ratio  # 圖案長邊目標
+    cap = int(target * 1.2)
+    motifs = [mm.resize((max(1, int(mm.width * cap / max(mm.size))), max(1, int(mm.height * cap / max(mm.size)))), Image.LANCZOS) if max(mm.size) > cap else mm for mm in motifs]
     placed = []
     tries = 0
-    while len(placed) < args.count and tries < args.count * 200:
+    # 佔位圖：用縮小的遮罩檢查圖案實際形狀有沒有疊到（含 --gap 間距），邊界一樣從對邊繞回
+    q = 6
+    grid = size // q
+    occ = np.zeros((grid, grid), dtype=bool)
+    gap = max(0, int(round(args.gap / q)))
+    while len(placed) < args.count and tries < args.count * 150:
         tries += 1
         m = rng.choice(motifs)
         scale = target * rng.uniform(0.7, 1.15) / max(m.size)
         w, h = max(1, int(m.width * scale)), max(1, int(m.height * scale))
         cx, cy = rng.uniform(0, size), rng.uniform(0, size)
         radius = max(w, h) * 0.5
-        if any(toroidal_dist((cx, cy), (px, py), size) < (radius + pr) * args.spacing for px, py, pr in placed):
+        if args.spacing and any(toroidal_dist((cx, cy), (px, py), size) < (radius + pr) * args.spacing for px, py, pr in placed):
             continue
+        angle = rng.uniform(-args.rotate, args.rotate) if args.rotate else 0
+        # 先用縮小版判斷有沒有疊到，通過了才做全尺寸縮放
+        small = m.resize((max(1, w // q), max(1, h // q)), Image.BILINEAR)
+        if angle:
+            small = small.rotate(angle, resample=Image.BILINEAR, expand=True)
+        rw, rh = small.width * q, small.height * q
+        x0, y0 = int(cx - rw / 2), int(cy - rh / 2)
+        mask = np.asarray(small.getchannel("A")) > 20
+        if gap:
+            mask = np.pad(mask, gap)
+            for _ in range(gap):
+                mask = mask | np.roll(mask, 1, 0) | np.roll(mask, -1, 0) | np.roll(mask, 1, 1) | np.roll(mask, -1, 1)
+        rows = (y0 // q - gap + np.arange(mask.shape[0])) % grid
+        cols = (x0 // q - gap + np.arange(mask.shape[1])) % grid
+        if (occ[np.ix_(rows, cols)] & mask).any():
+            continue
+        occ[np.ix_(rows, cols)] |= mask
         piece = m.resize((w, h), Image.LANCZOS)
-        if args.rotate:
-            piece = piece.rotate(rng.uniform(-args.rotate, args.rotate), resample=Image.BICUBIC, expand=True)
+        if angle:
+            piece = piece.rotate(angle, resample=Image.BICUBIC, expand=True)
         paste_wrapped(canvas, piece, int(cx - piece.width / 2), int(cy - piece.height / 2))
         placed.append((cx, cy, radius))
     out = Path(args.out)
@@ -198,7 +222,8 @@ def main():
     t.add_argument("--bg", default="#ffffff")
     t.add_argument("--count", type=int, default=40)
     t.add_argument("--motif-ratio", type=float, default=0.12, help="圖案長邊佔圖寬比例")
-    t.add_argument("--spacing", type=float, default=0.9, help="越大越疏")
+    t.add_argument("--spacing", type=float, default=0.0, help="圓形粗篩，越大越疏；0＝不用，只看實際形狀")
+    t.add_argument("--gap", type=int, default=50, help="圖案之間最少留幾 px（3600 px 畫布）")
     t.add_argument("--rotate", type=float, default=20)
     t.add_argument("--seed", type=int, default=0)
     t.set_defaults(func=cmd_tile)
