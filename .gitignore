@@ -1,0 +1,6 @@
+# 原圖與輸出檔太大，不進 git；成品放雲端硬碟
+raw/
+out/
+*.zip
+__pycache__/
+.env

@@ -1,0 +1,40 @@
+# AI 數位商品
+
+把 AI 生成的素材放到國外市集賣，市集會自己帶買家來。這是副業三專案之一；預算分配和跨專案的決定回總部對話討論。
+
+## 現況（2026-12-06）
+
+| 項目 | 狀態 |
+|---|---|
+| 利基 | 季節數位紙／無縫圖樣：情人節 → 聖派翠克節、復活節 → 春季花卉 |
+| 主力市集 | Creative Fabrica（CF）。Design Bundles 不收新賣家，不做 |
+| 圖庫 | 先上 Adobe Stock、Freepik；之後加 Dreamstime、123RF |
+| 印刷商品 | 作品集送出後再試 Zazzle；TeePublic 等有合適的設計再上 |
+| 產圖 | ChatGPT 付費版為主；Vercel AI Gateway 只用每月免費額度，不買點數 |
+| 收款 | PayPal 為主、Payoneer 備援；台灣帳戶收不收得到，等 CF 第一筆撥款實測 |
+
+## 規則（每件都要守）
+
+1. 一律標示 AI 生成，或放進平台的 AI 分類。
+2. 提示詞、標題、標籤不放藝術家、品牌、角色名稱。
+3. 上架前用 USPTO 和 TMview 查標題和標籤用字，結果記進 `tracking/listings.csv`。
+4. 不上這些平台：Etsy、Shutterstock、Canva、Envato、Alamy、PromptBase。
+5. 登入平台用使用者自己的 Chrome，帳號密碼由使用者自己輸入。
+6. 要花錢的事（付費工具、Payoneer 年費等）先回總部對話核准。
+
+## 停損
+
+上架 50 件仍然零銷售，就換利基。
+
+- 「件」＝不同的設計：同一張圖上多個平台只算 1 件；CF 一組 10 張算 10 件。
+- 計數看 `tracking/listings.csv`。
+
+## 目錄
+
+| 路徑 | 內容 |
+|---|---|
+| `docs/01-payouts.md` | 各平台付款到台灣的方式 |
+| `docs/02-paypal-test.md` | PayPal 小額測試步驟與紀錄 |
+| `docs/03-niche.md` | 利基比較與決定 |
+| `docs/04-listing-checklist.md` | 上架前檢查清單 |
+| `tracking/listings.csv` | 上架追蹤與停損計數 |
