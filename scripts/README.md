@@ -8,6 +8,7 @@
 | 切圖案（ChatGPT 白底圖才需要） | `python3 scripts/pattern.py extract raw/v01.png out/motifs/` | 一個個去背的圖案 PNG |
 | 拼無縫圖 | `python3 scripts/pattern.py tile out/motifs/ out/kit1/p01.jpg --bg "#fbe9ec" --seed 1` | 3600 px、300 DPI JPG |
 | 接縫檢查 | `python3 scripts/pattern.py check out/kit1/p01.jpg out/kit1/p01_check.jpg` | 2x2 拼接＋平移半格 |
+| 整組重做 | `bash scripts/kits.sh` | `out/kits/valentine`、`out/kits/spring` 各 10 張＋預覽圖 |
 | 預覽圖 | `python3 scripts/pattern.py preview out/kit1/p0*.jpg out/kit1/preview.jpg` | CF 用 1200x800 |
 
 - 拼圖時圖案超出邊界的部分會從對邊繞回來，所以一定無縫。

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><!-- AI 生成：Claude 手寫 SVG，2026-12-06。不含文字、商標，也不模仿特定藝術家。 -->
+<path d="M100 120 L84 194 M100 120 L100 196 M100 120 L116 194" stroke="#6E9A6B" stroke-width="5" stroke-linecap="round"/>
+<path d="M60 70 C40 60 34 90 52 100 C70 108 84 92 60 70 Z M140 70 C160 60 166 90 148 100 C130 108 116 92 140 70 Z" fill="#8DB38B"/>
+<g transform="translate(74 70)" fill="#F9C9D4">
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(0)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(72)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(144)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(216)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(288)"/>
+</g><circle cx="74" cy="70" r="9" fill="#F6D776"/>
+<g transform="translate(126 70)" fill="#B9A3D6">
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(0)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(72)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(144)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(216)"/>
+<ellipse cx="0" cy="-20" rx="14" ry="20" transform="rotate(288)"/>
+</g><circle cx="126" cy="70" r="9" fill="#F6D776"/>
+<g transform="translate(100 46)" fill="#F7B89A">
+<ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(0)"/>
+<ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(72)"/>
+<ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(144)"/>
+<ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(216)"/>
+<ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(288)"/>
+</g><circle cx="100" cy="46" r="10" fill="#F6D776"/>
+<g transform="translate(100 96)" fill="#FFFDF7">
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(0)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(72)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(144)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(216)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(288)"/>
+</g><circle cx="100" cy="96" r="8" fill="#F6D776"/>
+<path d="M80 140 L120 140 L114 158 L86 158 Z" fill="#F4A6B7"/>
+<path d="M100 148 C86 138 74 144 78 154 C82 162 94 156 100 148 C106 156 118 162 122 154 C126 144 114 138 100 148 Z" fill="#E68A9E"/>
+</svg>

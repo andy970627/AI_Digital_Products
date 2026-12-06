@@ -1,0 +1,19 @@
+# 上架文案（Lark & Tulip）
+
+規格共通：10 張無縫 JPG，3600×3600 px、300 DPI（12×12 吋），可商用規則照各平台。每件都要標示 AI 生成或放進 AI 分類。
+標題和標籤上架前照 `docs/04-listing-checklist.md` 查商標；這裡只用一般描述詞，沒有品牌、角色、藝術家名。
+
+## Kit 1：情人節（`motifs/valentine`）
+- **CF 標題**：Valentine Seamless Pattern Digital Paper – Hearts, Roses, Love Letters & Lovebirds
+- **CF 說明**：10 seamless Valentine's Day patterns in blush, cream and wine tones. Hearts, tulips, roses, love letters, bows, cupcakes, macarons and little birds. 3600×3600 px JPG, 300 DPI (12×12 in). Great for scrapbooking, card making, gift wrap, planners and backgrounds. Created with AI assistance.
+- **標籤**：valentine digital paper, seamless pattern, heart pattern, valentines day background, love pattern, pink digital paper, scrapbook paper, rose pattern, lovebirds, cute valentine, gift wrap pattern, card making, romantic pattern, blush pink, cupcake pattern
+
+## Kit 2：春季花卉（`motifs/spring`）
+- **CF 標題**：Spring Floral Seamless Pattern Digital Paper – Daisies, Blossoms, Bees & Butterflies
+- **CF 說明**：10 seamless spring patterns in soft cream, sage, sky and lilac. Daisies, bellflowers, poppies, cherry blossoms, leaves, eucalyptus, bees, butterflies and little bouquets. 3600×3600 px JPG, 300 DPI (12×12 in). Great for scrapbooking, spring and Easter crafts, stationery and backgrounds. Created with AI assistance.
+- **標籤**：spring digital paper, floral seamless pattern, daisy pattern, cherry blossom pattern, bee pattern, butterfly pattern, pastel floral, spring background, scrapbook paper, easter digital paper, botanical pattern, wildflower pattern, sage green, nursery pattern, cute floral
+
+## 圖庫（Adobe Stock、Freepik）
+- 一張一件，不放整組；標題寫成「Seamless pattern with …」，例如 `Seamless pattern with hearts, roses and lovebirds on blush pink background`。
+- 勾選「使用生成式 AI 工具製作」；關鍵字取上面標籤再加 `seamless`, `repeat`, `texture`, `wallpaper`, `textile`。
+- 同一組裡太相像的（只差底色）不要一次全上，先各上 5 張。

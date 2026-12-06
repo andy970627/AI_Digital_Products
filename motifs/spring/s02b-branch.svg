@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><!-- AI 生成：Claude 手寫 SVG，2026-12-06。不含文字、商標，也不模仿特定藝術家。 -->
+<path d="M14 170 C60 150 110 120 186 40 M96 128 C104 100 100 80 92 64" fill="none" stroke="#8A6A5C" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(150 76)" fill="#F9C9D4">
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(0)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(72)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(144)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(216)"/>
+<ellipse cx="0" cy="-18" rx="12" ry="18" transform="rotate(288)"/>
+</g><circle cx="150" cy="76" r="7" fill="#F4A6B7"/>
+<g transform="translate(90 62)" fill="#F4A6B7">
+<ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(0)"/>
+<ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(72)"/>
+<ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(144)"/>
+<ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(216)"/>
+<ellipse cx="0" cy="-16" rx="11" ry="16" transform="rotate(288)"/>
+</g><circle cx="90" cy="62" r="6" fill="#E68A9E"/>
+<g transform="translate(60 148)" fill="#F9C9D4">
+<ellipse cx="0" cy="-17" rx="11" ry="17" transform="rotate(0)"/>
+<ellipse cx="0" cy="-17" rx="11" ry="17" transform="rotate(72)"/>
+<ellipse cx="0" cy="-17" rx="11" ry="17" transform="rotate(144)"/>
+<ellipse cx="0" cy="-17" rx="11" ry="17" transform="rotate(216)"/>
+<ellipse cx="0" cy="-17" rx="11" ry="17" transform="rotate(288)"/>
+</g><circle cx="60" cy="148" r="7" fill="#F4A6B7"/>
+<circle cx="182" cy="40" r="8" fill="#F4A6B7"/><circle cx="120" cy="112" r="7" fill="#F9C9D4"/>
+</svg>
