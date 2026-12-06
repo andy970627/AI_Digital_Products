@@ -21,6 +21,7 @@
 4. 不上這些平台：Etsy、Shutterstock、Canva、Envato、Alamy、PromptBase。
 5. 登入平台用使用者自己的 Chrome，帳號密碼由使用者自己輸入。
 6. 要花錢的事（付費工具、Payoneer 年費等）先回總部對話核准。
+7. 這個 repo 是公開的：不放本名、email、各平台帳號 ID（含末兩碼）、收款帳戶、雲端硬碟和信件連結；收入只記金額。
 
 ## 停損
 
