@@ -38,3 +38,5 @@
 | `docs/03-niche.md` | 利基比較與決定 |
 | `docs/04-listing-checklist.md` | 上架前檢查清單 |
 | `tracking/listings.csv` | 上架追蹤與停損計數 |
+| `prompts/chatgpt-motifs.md` | ChatGPT 產圖案的提示詞 |
+| `scripts/` | 切圖案、拼無縫圖、接縫檢查、預覽圖的腳本 |
