@@ -12,7 +12,7 @@
 | 印刷商品 | 作品集送出後再試 Zazzle；TeePublic 等有合適的設計再上 |
 | 產圖 | Claude 手寫 SVG 圖案為主（`motifs/`，不花錢）；ChatGPT 付費版是備案；Vercel AI Gateway 只用每月免費額度，不買點數 |
 | 店名 | Lark & Tulip（12/6 選定；商標初查見 `docs/05-brand.md`） |
-| 進度 | 6 個商品已做好（12/6）：情人節、春季各一組數位紙、剪貼畫＋貼紙、著色頁；Pinterest 圖釘 18 張。下一步：上 Adobe Stock 和 Behance → 申請 CF → 開 Pinterest |
+| 進度 | 12 個商品已做好（12/6）：情人節、春季、聖派翠克節、復活節各一組數位紙、剪貼畫＋貼紙、著色頁；Pinterest 圖釘 36 張。下一步：上 Adobe Stock 和 Behance → 申請 CF → 開 Pinterest |
 | 驗證 | 上架前查需求、上架後 4 週比較三種商品（`docs/07-demand.md`） |
 | 收款 | PayPal 為主、Payoneer 備援；台灣帳戶收不收得到，等 CF 第一筆撥款實測 |
 

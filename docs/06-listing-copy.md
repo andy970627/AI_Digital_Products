@@ -27,6 +27,20 @@
 - **標籤**：valentine coloring pages, kids coloring pages, bold and easy coloring, toddler coloring, printable coloring pages, valentines day activity, heart coloring page, classroom valentine, preschool printable, simple coloring pages, coloring sheets, kids activity, valentine printable, love coloring, easy coloring
 - 春季版：Spring Coloring Pages for Kids – 10 Bold and Easy Printable Pages；標籤換成 spring coloring pages, flower coloring pages, bee coloring page, butterfly coloring page, easter activity, preschool spring, toddler coloring, bold and easy coloring, garden coloring, kids printable, classroom spring, simple coloring pages, coloring sheets, nature coloring, spring printable
 
+## Kit 7：聖派翠克節圖樣（`motifs/stpatrick`）
+- **CF 標題**：St. Patrick's Day Seamless Pattern Digital Paper – Shamrocks, Rainbows, Gold Coins & Horseshoes
+- **CF 說明**：10 seamless St. Patrick's Day patterns in cream, mint, gold and forest green. Shamrocks, four-leaf clovers, rainbows, gold coins, pots of gold, horseshoes, green hats and bows. 3600×3600 px JPG, 300 DPI (12×12 in). Great for scrapbooking, cards, party printables and backgrounds. Created with AI assistance.
+- **標籤**：st patricks day digital paper, shamrock pattern, seamless pattern, clover pattern, lucky pattern, green digital paper, rainbow pattern, gold coins, irish pattern, four leaf clover, scrapbook paper, party printable, spring pattern, horseshoe, gift wrap pattern
+- 剪貼畫版（Illustrations）：St. Patrick's Day Clipart Bundle – 12 PNG & SVG Elements + Printable Sticker Sheet；標籤 st patricks clipart, shamrock clipart, clover png, rainbow clipart, pot of gold clipart, lucky clipart, shamrock svg, printable stickers, planner stickers, irish clipart, green clipart, kids crafts, classroom printable, cute clipart, card making
+- 著色頁版（Coloring Pages）：St. Patrick's Day Coloring Pages for Kids – 10 Bold and Easy Printable Pages；標籤 st patricks coloring pages, shamrock coloring page, rainbow coloring page, kids coloring pages, bold and easy coloring, toddler coloring, preschool printable, classroom activity, march printable, simple coloring pages, coloring sheets, lucky coloring, kids activity, irish coloring, easy coloring
+
+## Kit 8：復活節圖樣（`motifs/easter`）
+- **CF 標題**：Easter Seamless Pattern Digital Paper – Eggs, Bunnies, Chicks & Carrots in Pastel
+- **CF 說明**：10 seamless pastel Easter patterns in blush, mint, sky, butter and lilac. Decorated eggs, bunnies, hatching chicks, carrots, baskets, daisies, tulips and confetti. 3600×3600 px JPG, 300 DPI (12×12 in). Great for scrapbooking, cards, egg hunt printables, gift wrap and backgrounds. Created with AI assistance.
+- **標籤**：easter digital paper, easter pattern, seamless pattern, easter egg pattern, bunny pattern, pastel digital paper, chick pattern, spring pattern, scrapbook paper, easter background, carrot pattern, nursery pattern, gift wrap pattern, cute easter, card making
+- 剪貼畫版：Easter Clipart Bundle – 12 Cute PNG & SVG Elements + Printable Sticker Sheet；標籤 easter clipart, bunny clipart, easter egg png, chick clipart, easter svg, carrot clipart, easter basket clipart, printable stickers, planner stickers, pastel clipart, spring clipart, kids easter, cute clipart, card making, nursery clipart
+- 著色頁版：Easter Coloring Pages for Kids – 10 Bold and Easy Printable Pages；標籤 easter coloring pages, bunny coloring page, easter egg coloring, chick coloring page, kids coloring pages, bold and easy coloring, toddler coloring, preschool easter, classroom activity, egg hunt activity, simple coloring pages, coloring sheets, spring coloring, kids printable, easy coloring
+
 ## 圖庫（Adobe Stock、Freepik）
 - 一張一件，不放整組；標題寫成「Seamless pattern with …」，例如 `Seamless pattern with hearts, roses and lovebirds on blush pink background`。
 - 勾選「使用生成式 AI 工具製作」；關鍵字取上面標籤再加 `seamless`, `repeat`, `texture`, `wallpaper`, `textile`。

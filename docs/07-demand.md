@@ -20,6 +20,10 @@ CF 和 Etsy 擋自動抓取，要用瀏覽器手動查，約 15 分鐘：
 | spring floral clipart | | | | | |
 | spring coloring pages | | | | | |
 | bee clipart | | | | | |
+| shamrock digital paper | | | | | |
+| st patricks clipart | | | | | |
+| easter coloring pages | | | | | |
+| easter egg pattern | | | | | |
 
 ## 上架後：4 週比較（記在 `tracking/listings.csv`）
 - 欄位：`product_type`（patterns／clipart／coloring）、`points`、`views`、`favorites`、`downloads`、`check_date`。每週一抄一次 CF 後台數字。

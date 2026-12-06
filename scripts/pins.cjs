@@ -1,4 +1,4 @@
-// Pinterest 直式圖釘（1000x1500）。用法：node scripts/pins.cjs out/pins
+// Pinterest 直式圖釘（1000x1500）。用法：node scripts/pins.cjs out/pins [只跑某組，如 easter]
 // 讀 out/kits、out/clipart、out/coloring 的成品，每個商品做 3 張：A 標題＋主視覺、B 情境、C 細節。
 const { chromium } = require('playwright');
 const fs = require('node:fs');
@@ -13,6 +13,8 @@ const ls = (d, re) => fs.readdirSync(path.join(ROOT, d)).filter(x => re.test(x))
 const KITS = {
   valentine: { name: 'Valentine', accent: '#D94B5C', ink: '#7a2a3d', bg: '#fff4e6' },
   spring: { name: 'Spring Floral', accent: '#6E9A6B', ink: '#3f5a46', bg: '#fff8ec' },
+  stpatrick: { name: "St. Patrick's", accent: '#3E8E5B', ink: '#2f5e3f', bg: '#fff6e0' },
+  easter: { name: 'Easter', accent: '#9B7FC7', ink: '#5B4A5E', bg: '#fff8ec' },
 };
 const FONT = `<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">`;
 const base = k => `*{box-sizing:border-box;margin:0}body{width:1000px;height:1500px;overflow:hidden;background:${k.bg};font-family:Nunito,sans-serif;color:${k.ink}}
@@ -61,7 +63,7 @@ function pages(kitKey, k) {
    <div style="position:absolute;left:70px;right:70px;top:1180px;text-align:center"><h1 style="font-size:60px">10 Printable Pages</h1><div class="sub">${k.name} · instant download</div></div>`]);
   return P;
 }
-const LINE_HERO = { valentine: 'v05a-bird', spring: 's04a-bee' };
+const LINE_HERO = { valentine: 'v05a-bird', spring: 's04a-bee', stpatrick: 'p05b-hat', easter: 'e03a-chick' };
 
 (async () => {
   const browser = await chromium.launch();
@@ -69,6 +71,7 @@ const LINE_HERO = { valentine: 'v05a-bird', spring: 's04a-bee' };
   const tmp = path.join(outDir, '_tmp.html');
   let n = 0;
   for (const [kk, k] of Object.entries(KITS)) {
+    if (process.argv[3] && process.argv[3] !== kk) continue;
     for (const [name, body] of pages(kk, k)) {
       fs.writeFileSync(tmp, `<!doctype html><html><head><meta charset="utf-8">${FONT}<style>${base(k)}</style></head><body>${body}</body></html>`);
       await page.goto('file://' + tmp, { waitUntil: 'networkidle' });

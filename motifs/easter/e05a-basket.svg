@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><!-- AI 生成：Claude 手寫 SVG，2026-12-06。不含文字、商標，也不模仿特定藝術家。 -->
+<path d="M40 104 C40 40 160 40 160 104" fill="none" stroke="#B98B5E" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="72" cy="100" rx="18" ry="24" fill="#F7C6D0" transform="rotate(-14 72 100)"/><ellipse cx="104" cy="94" rx="18" ry="24" fill="#BFDDF0"/><ellipse cx="134" cy="100" rx="18" ry="24" fill="#CDB8E6" transform="rotate(14 134 100)"/>
+<path d="M30 108 L170 108 L156 176 L44 176 Z" fill="#D9AE7E"/>
+<path d="M36 128 L164 128 M40 150 L160 150" stroke="#B98B5E" stroke-width="5"/>
+<path d="M66 108 L70 176 M100 108 L100 176 M134 108 L130 176" stroke="#B98B5E" stroke-width="5"/>
+<rect x="26" y="102" width="148" height="14" rx="7" fill="#C99A6A"/>
+<path d="M50 108 C54 100 60 100 62 108 M140 108 C144 100 150 100 152 108" fill="#7DB58A"/>
+</svg>

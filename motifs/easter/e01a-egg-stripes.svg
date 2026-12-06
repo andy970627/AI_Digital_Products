@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><!-- AI 生成：Claude 手寫 SVG，2026-12-06。不含文字、商標，也不模仿特定藝術家。 -->
+<defs><clipPath id="c"><path d="M100 26 C140 26 162 94 162 126 C162 162 134 182 100 182 C66 182 38 162 38 126 C38 94 60 26 100 26 Z"/></clipPath></defs>
+<path d="M100 26 C140 26 162 94 162 126 C162 162 134 182 100 182 C66 182 38 162 38 126 C38 94 60 26 100 26 Z" fill="#F7C6D0"/>
+<g clip-path="url(#c)"><path d="M20 82 L40 70 L60 82 L80 70 L100 82 L120 70 L140 82 L160 70 L180 82 L180 96 L160 84 L140 96 L120 84 L100 96 L80 84 L60 96 L40 84 L20 96 Z" fill="#CDB8E6"/>
+<rect x="20" y="118" width="160" height="18" fill="#BFE3CF"/><rect x="20" y="150" width="160" height="8" fill="#CDB8E6"/></g>
+</svg>

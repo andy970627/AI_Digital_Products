@@ -26,6 +26,22 @@ LAYOUT = {
                  ["s05a-bouquet", "s03a-leaf", "s01c-poppy", "s01b-bellflower"],
                  ["s02a-blossom", "s04b-butterfly", "s03b-eucalyptus", "s01a-daisy"]],
     },
+    "stpatrick": {
+        "hero": ["p01a-shamrock-solid", "p02a-clover-four", "p03a-rainbow", "p04b-pot", "p05b-hat", "p05a-horseshoe"],
+        "corner": ["p06b-sparkle", "p06c-minis", "p01c-shamrock-outline", "p04a-coins"],
+        "grid": [["p01b-shamrock-dots", "p06a-bow", "p04a-coins", "p02a-clover-four"],
+                 ["p05b-hat", "p03a-rainbow", "p01a-shamrock-solid", "p06b-sparkle"],
+                 ["p04b-pot", "p05a-horseshoe", "p06a-bow", "p01c-shamrock-outline"],
+                 ["p02a-clover-four", "p04a-coins", "p03a-rainbow", "p01b-shamrock-dots"]],
+    },
+    "easter": {
+        "hero": ["e02b-bunny-face", "e03a-chick", "e05a-basket", "e02a-bunny", "e01a-egg-stripes", "e04a-carrot"],
+        "corner": ["e06b-confetti", "e04b-daisy", "e06a-sprig", "e01b-egg-dots"],
+        "grid": [["e01a-egg-stripes", "e01b-egg-dots", "e01c-egg-wave", "e04b-daisy"],
+                 ["e02b-bunny-face", "e04a-carrot", "e03a-chick", "e05b-tulip"],
+                 ["e05a-basket", "e02a-bunny", "e04b-daisy", "e01c-egg-wave"],
+                 ["e03a-chick", "e05b-tulip", "e01b-egg-dots", "e02b-bunny-face"]],
+    },
 }
 
 
