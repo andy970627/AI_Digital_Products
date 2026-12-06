@@ -13,6 +13,8 @@
 | 著色線稿 | `python3 scripts/lineart.py motifs/valentine out/lineart-svg/valentine 4` → render_svg 2400 px | 黑線白底 SVG／PNG |
 | 著色頁 | `python3 scripts/coloring.py valentine out/lineart-png/valentine out/coloring/valentine` | 10 頁 PNG＋PDF＋預覽 |
 | Pinterest 圖釘 | `node scripts/pins.cjs out/pins` | 每商品 3 張 1000×1500 |
+| Adobe Stock 包 | `python3 scripts/stock_pack.py out/upload/adobe-stock` | 每組 5 張改短檔名＋官方格式 CSV（自動檢查欄位上限） |
+| CF 包 | `node scripts/cf_previews.cjs out/upload/cf` → `python3 scripts/cf_pack.py out/upload/cf` | 每件：下載檔 zip、3 張 1200×800 預覽、listing.txt |
 | 預覽圖 | `python3 scripts/pattern.py preview out/kit1/p0*.jpg out/kit1/preview.jpg` | CF 用 1200x800 |
 
 - 拼圖時圖案超出邊界的部分會從對邊繞回來，所以一定無縫。
