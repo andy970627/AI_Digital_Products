@@ -10,7 +10,8 @@
 | 主力市集 | Creative Fabrica（CF）。Design Bundles 不收新賣家，不做 |
 | 圖庫 | 先上 Adobe Stock、Freepik；之後加 Dreamstime、123RF |
 | 印刷商品 | 作品集送出後再試 Zazzle；TeePublic 等有合適的設計再上 |
-| 產圖 | ChatGPT 付費版為主；Vercel AI Gateway 只用每月免費額度，不買點數 |
+| 產圖 | Claude 手寫 SVG 圖案為主（`motifs/`，不花錢）；ChatGPT 付費版是備案；Vercel AI Gateway 只用每月免費額度，不買點數 |
+| 進度 | 情人節 15 個圖案、6 張樣品已做好（12/6），等確認品質和店名 |
 | 收款 | PayPal 為主、Payoneer 備援；台灣帳戶收不收得到，等 CF 第一筆撥款實測 |
 
 ## 規則（每件都要守）
@@ -39,5 +40,6 @@
 | `docs/03-niche.md` | 利基比較與決定 |
 | `docs/04-listing-checklist.md` | 上架前檢查清單 |
 | `tracking/listings.csv` | 上架追蹤與停損計數 |
-| `prompts/chatgpt-motifs.md` | ChatGPT 產圖案的提示詞 |
-| `scripts/` | 切圖案、拼無縫圖、接縫檢查、預覽圖的腳本 |
+| `motifs/` | Claude 手寫的 SVG 圖案原始檔（向量） |
+| `prompts/chatgpt-motifs.md` | ChatGPT 產圖案的提示詞（備案） |
+| `scripts/` | SVG 轉 PNG、切圖案、拼無縫圖、接縫檢查、預覽圖的腳本 |

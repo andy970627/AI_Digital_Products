@@ -4,12 +4,15 @@
 
 | 步驟 | 指令 | 產出 |
 |---|---|---|
-| 切圖案 | `python3 scripts/pattern.py extract raw/v01.png out/motifs/` | 一個個去背的圖案 PNG |
+| SVG 轉 PNG | `node scripts/render_svg.cjs motifs/valentine out/motifs/valentine 1200` | 透明背景 PNG（用內建 Playwright） |
+| 切圖案（ChatGPT 白底圖才需要） | `python3 scripts/pattern.py extract raw/v01.png out/motifs/` | 一個個去背的圖案 PNG |
 | 拼無縫圖 | `python3 scripts/pattern.py tile out/motifs/ out/kit1/p01.jpg --bg "#fbe9ec" --seed 1` | 3600 px、300 DPI JPG |
 | 接縫檢查 | `python3 scripts/pattern.py check out/kit1/p01.jpg out/kit1/p01_check.jpg` | 2x2 拼接＋平移半格 |
 | 預覽圖 | `python3 scripts/pattern.py preview out/kit1/p0*.jpg out/kit1/preview.jpg` | CF 用 1200x800 |
 
 - 拼圖時圖案超出邊界的部分會從對邊繞回來，所以一定無縫。
 - 調疏密用 `--count`、`--spacing`；調圖案大小用 `--motif-ratio`；換色用 `--bg`；換排法用 `--seed`。
+- `tile` 讀圖案時會自動裁掉四周透明空白。
 - `raw/`、`out/` 不進 git，成品放雲端硬碟。
+- 2026-12-06 用 15 個 SVG 圖案做 6 張樣品：邊緣色差 0.32～0.76，圖內相鄰像素差 0.38～0.53，接縫檢查圖目視看不到接縫。
 - 2026-12-06 用測試圖驗證：邊緣色差 0.4～0.75，和圖內相鄰像素差（約 0.47）相同，看不出接縫。

@@ -95,6 +95,7 @@ def cmd_extract(args):
 def load_motifs(src):
     paths = sorted(Path(src).glob("*.png")) if Path(src).is_dir() else [Path(src)]
     motifs = [Image.open(p).convert("RGBA") for p in paths]
+    motifs = [m.crop(m.getchannel("A").getbbox()) for m in motifs]  # 裁掉四周透明空白
     if not motifs:
         sys.exit(f"找不到圖案 PNG：{src}")
     return motifs
