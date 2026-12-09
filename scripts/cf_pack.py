@@ -1,9 +1,8 @@
 """CF 上架包：每件商品一個資料夾＝下載檔 zip＋3 張 1200x800 預覽圖＋listing.txt。
-用法：先 node scripts/cf_previews.cjs out/upload/cf（產生預覽圖 2、3），再 python3 scripts/cf_pack.py out/upload/cf
+用法：先 node scripts/cf_previews.cjs out/upload/cf（產生預覽圖 1 封面、2、3），再 python3 scripts/cf_pack.py out/upload/cf
 圖樣的下載檔用 JPG 品質 90 重新存一份（還是太大就降到 85、80）（3600 px、300 DPI 不變），讓每包小於雲端硬碟連接器的上限。
 """
 import io
-import shutil
 import sys
 import zipfile
 from pathlib import Path
@@ -36,13 +35,11 @@ def download_zip(kit, kind, dest, q=90):
 
 def main():
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "out/upload/cf")
-    first = {"patterns": "out/kits/{k}/preview.jpg", "clipart": "out/clipart/{k}/preview.jpg", "coloring": "out/coloring/{k}/preview.jpg"}
     errs = []
     for folder, kind, title, desc, tags in products():
         kit = folder.split("-")[0]
         d = out / folder
         d.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(first[kind].format(k=kit), d / "preview-1.jpg")
         (d / "listing.txt").write_text(f"TITLE\n{title}\n\nDESCRIPTION\n{desc}\n\nTAGS\n{tags}\n\nAI：上架時勾選或選 AI 類別（本商品以 AI 協助製作）\n", encoding="utf-8")
         for i in (1, 2, 3):
             p = d / f"preview-{i}.jpg"

@@ -1,0 +1,25 @@
+{
+  "_note": "Lark & Tulip 視覺設計變數。改這裡，pins.cjs、cf_previews.cjs 會一起變。說明見 docs/10-visual-system.md",
+  "name": "LARK & TULIP",
+  "fonts": {
+    "display": { "family": "Fraunces", "file": "assets/fonts/Fraunces-VF.ttf", "weight": 700 },
+    "body": { "family": "Nunito", "file": "assets/fonts/Nunito-VF.ttf", "weight": 800 }
+  },
+  "neutral": { "paper": "#ffffff" },
+  "radius": { "sm": 8, "md": 16, "lg": 26, "pill": 40 },
+  "shadow": {
+    "1": "0 6px 18px rgba(0,0,0,.12)",
+    "2": "0 16px 36px rgba(0,0,0,.18)",
+    "3": "0 28px 56px rgba(0,0,0,.25)"
+  },
+  "type": {
+    "pin": { "display": 150, "h1": 78, "h2": 64, "sub": 34, "chip": 26, "brand": 30 },
+    "cf": { "cover": 66, "h1": 54, "sub": 26, "chip": 22, "brand": 20 }
+  },
+  "kits": {
+    "valentine": { "name": "Valentine", "accent": "#D94B5C", "ink": "#7a2a3d", "bg": "#fff4e6", "hero": "v05a-bird" },
+    "spring": { "name": "Spring Floral", "accent": "#6E9A6B", "ink": "#3f5a46", "bg": "#fff8ec", "hero": "s04a-bee" },
+    "stpatrick": { "name": "St. Patrick's", "accent": "#3E8E5B", "ink": "#2f5e3f", "bg": "#fff6e0", "hero": "p05b-hat" },
+    "easter": { "name": "Easter", "accent": "#9B7FC7", "ink": "#5B4A5E", "bg": "#fff8ec", "hero": "e03a-chick" }
+  }
+}
