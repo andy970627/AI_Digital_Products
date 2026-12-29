@@ -16,3 +16,6 @@
   - 來源：https://trademarks.justia.com/903/54/lark-90354208.html 等搜尋結果
 - **還沒做**：USPTO 官方 Trademark Search（https://tmsearch.uspto.gov/）和 TMview（https://www.tmdn.org/tmview/）要用瀏覽器查，雲端連不上它們的介面。開店前用瀏覽器查一次 `lark tulip`，結果補在這裡。
 - 店名只是賣家名稱，不打算註冊商標；查詢是為了避免和現有品牌撞名。
+
+## 視覺
+顏色、字型、店名標記與封面規則見 [10-visual-system.md](10-visual-system.md)。
